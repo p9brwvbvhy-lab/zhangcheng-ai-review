@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="章程智审：基于本地人工智能分类模型与公司法规则引擎的公司章程审查系统。">
+  <title>章程智审 · 公司章程智能审查系统</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="章程智审首页">
+      <span class="brand-seal">章</span>
+      <span class="brand-copy"><strong>章程智审</strong><small>ZHANGCHENG AI REVIEW</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#review">审查台</a>
+      <a href="#method">审查依据</a>
+      <a href="#guide">使用说明</a>
+    </nav>
+    <span class="privacy-badge"><i></i> 本地 AI · 原始文件不留存</span>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPANY LAW · 2024 REVISION</p>
+        <h1>给公司章程，<br>做一次<span>有依据的体检</span>。</h1>
+        <p class="hero-lead">上传章程，系统自动识别条款结构，对照现行《公司法》检查必载事项与典型风险，并生成一张可下载的中文审查长图。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#review">上传章程开始审查</a>
+          <button class="button button-ghost" id="hero-demo">查看示例报告</button>
+        </div>
+        <div class="trust-row">
+          <span><b>15</b> 个审查维度</span>
+          <span><b>20+</b> 条合规规则</span>
+          <span><b>4</b> 种文件格式</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="document-mock">
+          <div class="doc-top"><span>公司章程</span><i>2026</i></div>
+          <div class="doc-line title-line"></div>
+          <div class="doc-line"></div>
+          <div class="doc-line short"></div>
+          <div class="doc-block">
+            <span>第一章　总则</span>
+            <div class="doc-line"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+          </div>
+          <div class="doc-block">
+            <span>第二章　股东会</span>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+          </div>
+          <div class="doc-seal">智<br>审</div>
+        </div>
+        <div class="float-chip chip-one"><span class="chip-dot ok"></span> 必载事项检查</div>
+        <div class="float-chip chip-two"><span class="chip-dot warn"></span> 新法风险提示</div>
+        <div class="float-chip chip-three">五维风险画像</div>
+      </div>
+    </section>
+
+    <section class="workbench section-shell" id="review">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / REVIEW DESK</p><h2>把文件交给系统，把判断留给自己。</h2></div>
+        <p>先看结构，再看规则，最后看原文。每一个结论都能回到具体条款。</p>
+      </div>
+      <div class="workbench-grid">
+        <div class="upload-card card">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="upload" role="tab" aria-selected="true">上传文件</button>
+            <button class="tab" data-tab="paste" role="tab" aria-selected="false">粘贴文本</button>
+          </div>
+          <div class="tab-pane" id="pane-upload">
+            <input type="file" id="file-input" accept=".docx,.pdf,.txt,.md" hidden>
+            <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="选择或拖拽章程文件">
+              <div class="upload-icon">
+                <svg viewBox="0 0 48 48" fill="none"><path d="M14 30H10a8 8 0 0 1-1-15.9A13 13 0 0 1 34 12a9 9 0 0 1 3 17.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M24 32V18m0 0-6 6m6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 38h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <h3>拖拽章程到这里，或点击选择</h3>
+              <p>支持 .docx / .pdf / .txt / .md，单文件不超过 10MB</p>
+              <span class="button button-small button-outline">选择文件</span>
+            </div>
+            <div class="selected-file" id="selected-file" hidden>
+              <div class="file-symbol">DOC</div>
+              <div><strong id="selected-name"></strong><small id="selected-size"></small></div>
+              <button class="text-button" id="clear-file">移除</button>
+            </div>
+            <div class="sample-area">
+              <div class="sample-label"><span>没有文件？载入演示样例</span><small>样例为虚构公司</small></div>
+              <div class="sample-buttons" id="sample-buttons">
+                <button class="sample-button" data-sample="compliant">规范示例</button>
+                <button class="sample-button" data-sample="risky">待整改示例</button>
+                <button class="sample-button" data-sample="one_person">一人公司</button>
+              </div>
+            </div>
+            <button class="button button-primary review-button" id="review-button" disabled>
+              <span>开始智能审查</span>
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="tab-pane" id="pane-paste" hidden>
+            <label class="paste-label" for="paste-text">粘贴公司章程正文</label>
+            <textarea id="paste-text" placeholder="请粘贴包含“第X条”条号的章程正文。系统不会保存原始文本。"></textarea>
+            <div class="paste-meta"><span id="paste-count">0 字</span><span>建议使用标准条号，识别更完整</span></div>
+            <button class="button button-primary review-button" id="paste-review-button">审查粘贴文本</button>
+          </div>
+          <p class="privacy-note">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12v10H6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 14v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            原始文件仅在内存中解析；输出目录仅保存审查结果与报告图。
+          </p>
+          <div class="inline-error" id="inline-error" hidden></div>
+        </div>
+
+        <aside class="dimension-card card">
+          <div class="aside-title"><span class="mini-seal">纲</span><div><h3>15 个审查维度</h3><p>覆盖公司从设立到退出的关键章程条款</p></div></div>
+          <div class="dimension-list" id="dimension-list"></div>
+          <div class="legal-anchor">
+            <span>法律基线</span>
+            <strong>《公司法》2023 年修订</strong>
+            <small>2024 年 7 月 1 日起施行</small>
+          </div>
+        </aside>
+      </div>
+
+      <div class="progress-card" id="progress-card" hidden>
+        <div class="progress-head"><strong>正在审查</strong><span id="progress-file">准备解析…</span></div>
+        <div class="progress-steps">
+          <div class="progress-step active"><i>1</i><span>解析章程文本</span></div>
+          <div class="progress-step"><i>2</i><span>识别条款结构</span></div>
+          <div class="progress-step"><i>3</i><span>匹配法律规则</span></div>
+          <div class="progress-step"><i>4</i><span>生成报告长图</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="results section-shell" id="results" hidden>
+      <div class="results-heading">
+        <div><p class="eyebrow">02 / REVIEW REPORT</p><h2>审查报告</h2></div>
+        <button class="button button-ghost button-small" id="reset-button">重新审查</button>
+      </div>
+
+      <div class="score-card card">
+        <div class="score-ring" id="score-ring"><div><strong id="score-value">0</strong><span>综合得分</span></div></div>
+        <div class="score-content">
+          <div class="score-title-row"><h3 id="result-company"></h3><span class="grade-pill" id="grade-pill"></span></div>
+          <p class="result-meta" id="result-meta"></p>
+          <p class="result-summary" id="result-summary"></p>
+          <div class="result-actions">
+            <a class="button button-primary button-small" id="download-image" download>下载报告长图</a>
+            <a class="button button-outline button-small" id="download-json" download>下载 JSON</a>
+            <button class="button button-ghost button-small" id="view-image">查看大图</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="metric-grid" id="metric-grid"></div>
+
+      <div class="analytics-grid">
+        <div class="card radar-card"><div class="card-heading"><h3>五维风险画像</h3><span>分数越高，结构越完整</span></div><div id="radar-chart"></div></div>
+        <div class="card dimension-score-card"><div class="card-heading"><h3>分维度得分</h3><span>与综合评分使用同一权重</span></div><div id="dimension-scores"></div></div>
+      </div>
+
+      <div class="card coverage-card">
+        <div class="card-heading"><h3>条款覆盖矩阵</h3><span id="coverage-legend">绿色已覆盖 · 红色缺失 · 金色/蓝色为替代安排</span></div>
+        <div class="coverage-grid" id="coverage-grid"></div>
+      </div>
+
+      <div class="card findings-card">
+        <div class="card-heading findings-heading"><div><h3>风险清单与整改建议</h3><span>每条结论均保留法条依据与原文定位</span></div><div class="filter-buttons" id="finding-filters"></div></div>
+        <div id="findings-list"></div>
+      </div>
+
+      <div class="card articles-card">
+        <div class="card-heading"><h3>条款识别明细</h3><span>用于人工复核分类结果</span></div>
+        <div class="article-list" id="article-list"></div>
+      </div>
+
+      <div class="card image-preview-card">
+        <div class="card-heading"><div><h3>审查报告长图</h3><span>适合打印、归档或发送给客户</span></div><button class="text-button" id="preview-image-top">放大查看</button></div>
+        <img id="report-preview" alt="公司章程审查报告长图" loading="lazy">
+      </div>
+      <p class="result-disclaimer" id="result-disclaimer"></p>
+    </section>
+
+    <section class="method section-shell" id="method">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / LEGAL BASELINE</p><h2>不是“套模板”，而是对照新法找差异。</h2></div>
+        <p>系统重点覆盖 2023 年修订《公司法》带来的高频变化，并明确区分强制性规则与章程可另行约定事项。</p>
+      </div>
+      <div class="method-grid">
+        <article class="method-card"><span class="method-no">01</span><h3>五年缴足</h3><p>有限责任公司全体股东认缴出资，原则上自公司成立之日起五年内缴足。</p><small>《公司法》第47条</small></article>
+        <article class="method-card"><span class="method-no">02</span><h3>法定代表人</h3><p>由代表公司执行公司事务的董事或者经理担任，并明确产生、变更办法。</p><small>《公司法》第10条、第46条</small></article>
+        <article class="method-card"><span class="method-no">03</span><h3>监督机构</h3><p>监事会之外，小型公司可设一名监事、设审计委员会，或经全体股东一致同意不设监事。</p><small>《公司法》第69条、第83条</small></article>
+        <article class="method-card"><span class="method-no">04</span><h3>表决比例</h3><p>普通决议须“过半数”；修改章程、增减资、合并分立解散等特别决议须“三分之二以上”。</p><small>《公司法》第66条</small></article>
+      </div>
+    </section>
+
+    <section class="guide section-shell" id="guide">
+      <div class="section-heading"><div><p class="eyebrow">04 / HOW IT WORKS</p><h2>三步完成一次辅助审查。</h2></div><p>系统给的是风险线索，不是最终法律意见。正式使用前请由执业律师复核。</p></div>
+      <div class="guide-grid">
+        <div><span>1</span><h3>输入章程</h3><p>上传 Word、PDF、文本，或直接粘贴正文。扫描版 PDF 需先 OCR。</p></div>
+        <div><span>2</span><h3>查看结果</h3><p>从综合评分、覆盖矩阵和风险清单三个层面定位问题，并回看原文。</p></div>
+        <div><span>3</span><h3>下载与复核</h3><p>下载报告长图或 JSON，结合公司类型、成立时间与监管要求人工确认。</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-seal">章</span><div><strong>章程智审</strong><small>让结构更清楚，让风险更可见。</small></div></div>
+    <p>本系统为课程研发的辅助审查原型，输出不构成正式法律意见书。法律规则存在适用前提，具体事项请咨询执业律师。</p>
+    <span>v1.0 · Local-first Legal AI</span>
+  </footer>
+
+  <div class="modal" id="image-modal" hidden>
+    <button class="modal-close" id="modal-close" aria-label="关闭">×</button>
+    <img id="modal-image" alt="审查报告大图">
+  </div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
