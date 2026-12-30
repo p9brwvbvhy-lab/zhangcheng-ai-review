@@ -1,0 +1,1344 @@
+{
+  "result_id": "6b0b4ce060b5",
+  "filename": "02_待整改示例_远航贸易有限公司章程.docx",
+  "title": "上海远航贸易有限公司章程",
+  "company_name": "上海远航贸易有限公司",
+  "company_type": "有限责任公司",
+  "is_one_person": false,
+  "created_at": "2026-12-30 17:41:16",
+  "score": 0,
+  "grade": "D",
+  "grade_label": "优先整改",
+  "summary": "系统识别到 9 个章节、21 条条款，发现 11 项高风险、3 项中风险、5 项提示，综合得分 0 分（优先整改）。优先处理：出资期限为二十年，超过五年上限；减资条款排除债权人通知或公告程序；清算义务人表述与新法不符；法定公积金提取安排低于法定比例；特别决议事项的表决比例低于三分之二；普通决议门槛写成了“二分之一以上/半数以上”；董事任期为五年，超过三年上限；董事会人数少于三人；为股东或实际控制人担保的决议机构错误；竞业限制条款缺少法定审批程序；法定代表人的任职角色不符合新法。",
+  "narrative_source": "模板综述",
+  "counts": {
+    "high": 11,
+    "medium": 3,
+    "low": 5
+  },
+  "stats": {
+    "article_count": 21,
+    "chapter_count": 9,
+    "character_count": 856,
+    "covered_count": 14,
+    "missing_count": 1,
+    "model_available": 1,
+    "low_confidence_articles": 0
+  },
+  "dimensions": [
+    {
+      "key": "foundation",
+      "name": "基础登记",
+      "description": "名称、住所与经营范围是否齐备",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    {
+      "key": "capital",
+      "name": "资本与股东",
+      "description": "出资安排是否明确，股东权利是否可落地",
+      "score": 78,
+      "high": 1,
+      "medium": 0,
+      "low": 2
+    },
+    {
+      "key": "governance",
+      "name": "治理结构",
+      "description": "权力机构、监督机构与法定代表人是否匹配",
+      "score": 0,
+      "high": 5,
+      "medium": 2,
+      "low": 3
+    },
+    {
+      "key": "operation",
+      "name": "运营与变更",
+      "description": "分配、担保、关联交易与增减资是否可预期",
+      "score": 28,
+      "high": 4,
+      "medium": 1,
+      "low": 0
+    },
+    {
+      "key": "termination",
+      "name": "终止与附则",
+      "description": "退出、清算、修改与生效规则是否完整",
+      "score": 84,
+      "high": 1,
+      "medium": 0,
+      "low": 0
+    }
+  ],
+  "coverage": [
+    {
+      "key": "basic_info",
+      "name": "公司名称与住所",
+      "dimension": "foundation",
+      "dimension_name": "基础登记",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第1项、第95条第1项、第7—8条",
+      "description": "公司名称应标明组织形态，住所应与主要办事机构所在地一致。",
+      "article_numbers": [
+        "一"
+      ]
+    },
+    {
+      "key": "business_scope",
+      "name": "经营范围",
+      "dimension": "foundation",
+      "dimension_name": "基础登记",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第2项、第95条第2项、第9条",
+      "description": "经营范围应明确；须经批准的项目应在取得批准后开展。",
+      "article_numbers": [
+        "二"
+      ]
+    },
+    {
+      "key": "capital_contribution",
+      "name": "注册资本与股东出资",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第3—5项、第47—54条、第95条第4、6项",
+      "description": "注册资本、股东、出资额、出资方式与出资日期应具体明确。",
+      "article_numbers": [
+        "三",
+        "四"
+      ]
+    },
+    {
+      "key": "shareholder_rights",
+      "name": "股东权利与义务",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "倡导",
+      "status": "缺失",
+      "article_count": 0,
+      "confidence": 0.0,
+      "legal_ref": "《公司法》第57条、第210条",
+      "description": "建议明示知情权、表决权、分红权与出资义务，减少解释争议。",
+      "article_numbers": []
+    },
+    {
+      "key": "equity_transfer",
+      "name": "股权转让与继承",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第84—90条",
+      "description": "建议约定对外转让通知、优先购买权及股东资格继承规则。",
+      "article_numbers": [
+        "十五"
+      ]
+    },
+    {
+      "key": "shareholders_meeting",
+      "name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载（一人公司可调整）",
+      "status": "已覆盖",
+      "article_count": 4,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第6项、第58—66条",
+      "description": "应明确股东会组成、职权与议事规则；一人公司可采用股东书面决定。",
+      "article_numbers": [
+        "七",
+        "八",
+        "九",
+        "十"
+      ]
+    },
+    {
+      "key": "board",
+      "name": "董事会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载（小型公司可替代）",
+      "status": "已覆盖",
+      "article_count": 3,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第6项、第67—75条",
+      "description": "应明确董事会组成、职权与议事规则；小型公司可设一名董事。",
+      "article_numbers": [
+        "十一",
+        "十二",
+        "十三"
+      ]
+    },
+    {
+      "key": "supervision",
+      "name": "监督机构",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "条件适用",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第6项、第69条、第76—83条",
+      "description": "可根据公司规模选择监事会、一名监事、审计委员会等法定监督安排。",
+      "article_numbers": [
+        "十四"
+      ]
+    },
+    {
+      "key": "legal_representative",
+      "name": "法定代表人",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第10—11条、第46条第7项、第95条第8项",
+      "description": "应明确法定代表人产生、变更办法，并由执行公司事务的董事或经理担任。",
+      "article_numbers": [
+        "五"
+      ]
+    },
+    {
+      "key": "profit_distribution",
+      "name": "利润分配与公积金",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导（股份公司必载）",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第210—214条、第95条第10项",
+      "description": "宜明确实缴出资比例、法定公积金与分配时点，避免与法定规则冲突。",
+      "article_numbers": [
+        "十六"
+      ]
+    },
+    {
+      "key": "investment_guarantee",
+      "name": "对外投资与担保",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第15条",
+      "description": "建议明确投资、担保的决议机构与限额，并为股东及实际控制人担保设置特别规则。",
+      "article_numbers": [
+        "十七"
+      ]
+    },
+    {
+      "key": "related_party",
+      "name": "关联交易与竞业限制",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第182—186条",
+      "description": "建议约定关联交易报告、审批与回避规则，以及竞业限制的审批程序。",
+      "article_numbers": [
+        "十八"
+      ]
+    },
+    {
+      "key": "capital_change",
+      "name": "增资与减资",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第218—228条",
+      "description": "宜明确增减资程序、优先认缴与债权人保护安排。",
+      "article_numbers": [
+        "十九"
+      ]
+    },
+    {
+      "key": "dissolution_liquidation",
+      "name": "解散与清算",
+      "dimension": "termination",
+      "dimension_name": "终止与附则",
+      "requirement": "倡导（股份公司必载）",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第229—242条、第95条第11项",
+      "description": "宜明确解散事由、清算组组成、债权人通知与剩余财产分配。",
+      "article_numbers": [
+        "二十",
+        "二十一"
+      ]
+    },
+    {
+      "key": "amendment_misc",
+      "name": "章程修改与附则",
+      "dimension": "termination",
+      "dimension_name": "终止与附则",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第5条、第66条、第87条",
+      "description": "宜明确修改程序、解释、生效、附件与未尽事宜处理。",
+      "article_numbers": [
+        "六"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "MISSING-SHAREHOLDER_RIGHTS",
+      "rule_id": "STRUCT-001",
+      "category": "shareholder_rights",
+      "category_name": "股东权利与义务",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "severity": "low",
+      "type": "missing",
+      "title": "缺少“股东权利与义务”条款",
+      "description": "未识别到“股东权利与义务”相关条款，当前文本在该维度存在结构缺口。倡导条款应结合公司类型、规模和登记要求人工复核。",
+      "legal_basis": [
+        "《公司法》第57条"
+      ],
+      "legal_excerpt": "股东有权查阅、复制公司章程、股东名册、股东会会议记录、董事会会议决议、监事会会议决议和财务会计报告。",
+      "suggestion": "建议明示知情权、表决权、分红权与出资义务，减少解释争议。",
+      "evidence": [],
+      "confidence": 0.9
+    },
+    {
+      "id": "CAP-005-CAPITAL_CONTRIBUTION",
+      "rule_id": "CAP-005",
+      "category": "capital_contribution",
+      "category_name": "注册资本与股东出资",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "severity": "high",
+      "type": "compliance",
+      "title": "出资期限为二十年，超过五年上限",
+      "description": "2023年修订《公司法》要求有限责任公司全体股东认缴的出资额自公司成立之日起五年内缴足。该期限表述可能超出法定上限。",
+      "legal_basis": [
+        "《公司法》第47条"
+      ],
+      "legal_excerpt": "有限责任公司的注册资本为在公司登记机关登记的全体股东认缴的出资额。全体股东认缴的出资额由股东按照公司章程的规定自公司成立之日起五年内缴足。法律、行政法规以及国务院决定对有限责任公司注册资本实缴、注册资本最低限额、股东出资期限另有规定的，从其规定。",
+      "suggestion": "将出资期限调整为自公司成立之日起五年内缴足；存量公司还应结合国务院注册资本过渡规定另行核查。",
+      "evidence": [
+        {
+          "article_number": "四",
+          "text": "股东甲以货币出资80万元，股东乙以货币出资20万元，剩余出资自公司成立之日起二十年内缴足。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "CAP-006-CAPITAL_CHANGE",
+      "rule_id": "CAP-006",
+      "category": "capital_change",
+      "category_name": "增资与减资",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "severity": "high",
+      "type": "compliance",
+      "title": "减资条款排除债权人通知或公告程序",
+      "description": "公司减资应编制资产负债表及财产清单，并依法通知和公告债权人。",
+      "legal_basis": [
+        "《公司法》第224条"
+      ],
+      "legal_excerpt": "公司减少注册资本，应当编制资产负债表及财产清单。公司应当自股东会作出减少注册资本决议之日起十日内通知债权人，并于三十日内在报纸上或者国家企业信用信息公示系统公告。债权人自接到通知之日起三十日内，未接到通知的自公告之日起四十五日内，有权要求公司清偿债务或者提供相应的担保。",
+      "suggestion": "补充减资决议后十日内通知债权人、三十日内公告及债权人清偿/担保请求权的处理规则。",
+      "evidence": [
+        {
+          "article_number": "十九",
+          "text": "公司减少注册资本无需通知债权人，也无需进行公告。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "DISS-002-DISSOLUTION_LIQUIDATION",
+      "rule_id": "DISS-002",
+      "category": "dissolution_liquidation",
+      "category_name": "解散与清算",
+      "dimension": "termination",
+      "dimension_name": "终止与附则",
+      "severity": "high",
+      "type": "compliance",
+      "title": "清算义务人表述与新法不符",
+      "description": "新《公司法》明确董事为公司清算义务人。清算组可以由章程另行约定组成人员，但不能据此排除董事的法定清算义务。",
+      "legal_basis": [
+        "《公司法》第232条"
+      ],
+      "legal_excerpt": "公司因本法第二百二十九条第一款第一项、第二项、第四项、第五项规定而解散的，应当清算。董事为公司清算义务人，应当在解散事由出现之日起十五日内组成清算组进行清算。清算组由董事组成，但是公司章程另有规定或者股东会决议另选他人的除外。清算义务人未及时履行清算义务，给公司或者债权人造成损失的，应当承担赔偿责任。",
+      "suggestion": "保留“董事为清算义务人”的法定表述；清算组组成另行依法约定。",
+      "evidence": [
+        {
+          "article_number": "二十",
+          "text": "股东为公司清算义务人，公司解散后由股东组成清算组进行清算。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "FIN-002-PROFIT_DISTRIBUTION",
+      "rule_id": "FIN-002",
+      "category": "profit_distribution",
+      "category_name": "利润分配与公积金",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "severity": "high",
+      "type": "compliance",
+      "title": "法定公积金提取安排低于法定比例",
+      "description": "公司分配当年税后利润时，应当提取利润的10%列入法定公积金；累计额达到注册资本50%以上的，可以不再提取。",
+      "legal_basis": [
+        "《公司法》第210条"
+      ],
+      "legal_excerpt": "公司分配当年税后利润时，应当提取利润的百分之十列入公司法定公积金。公司法定公积金累计额为公司注册资本的百分之五十以上的，可以不再提取。公司弥补亏损和提取公积金后所余税后利润，有限责任公司按照股东实缴的出资比例分配利润，全体股东约定不按照出资比例分配利润的除外；股份有限公司按照股东所持有的股份比例分配利润，公司章程另有规定的除外。",
+      "suggestion": "明确“按当年税后利润的10%提取法定公积金，累计额达注册资本50%以上后可不再提取”。",
+      "evidence": [
+        {
+          "article_number": "十六",
+          "text": "公司利润按照股东认缴的出资比例分配，不提取法定公积金。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "GOV-001-SHAREHOLDERS_MEETING",
+      "rule_id": "GOV-001",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "high",
+      "type": "compliance",
+      "title": "特别决议事项的表决比例低于三分之二",
+      "description": "修改章程、增减注册资本、合并、分立、解散、变更公司形式等事项，依法应经代表三分之二以上表决权的股东通过。",
+      "legal_basis": [
+        "《公司法》第66条"
+      ],
+      "legal_excerpt": "股东会的议事方式和表决程序，除本法有规定的外，由公司章程规定。股东会作出决议，应当经代表过半数表决权的股东通过。股东会作出修改公司章程、增加或者减少注册资本的决议，以及公司合并、分立、解散或者变更公司形式的决议，应当经代表三分之二以上表决权的股东通过。",
+      "suggestion": "将特别决议事项统一调整为“经代表三分之二以上表决权的股东通过”。",
+      "evidence": [
+        {
+          "article_number": "九",
+          "text": "股东会作出修改公司章程、增加或者减少注册资本、合并、分立、解散的决议，应当经代表过半数表决权的股东通过。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "GOV-002-SHAREHOLDERS_MEETING",
+      "rule_id": "GOV-002",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "high",
+      "type": "compliance",
+      "title": "普通决议门槛写成了“二分之一以上/半数以上”",
+      "description": "《公司法》第六十六条要求普通决议经代表“过半数”表决权的股东通过。“以上”包含本数，因此“二分之一以上”可能允许恰好50%赞成即通过，低于法定门槛。",
+      "legal_basis": [
+        "《公司法》第66条"
+      ],
+      "legal_excerpt": "股东会的议事方式和表决程序，除本法有规定的外，由公司章程规定。股东会作出决议，应当经代表过半数表决权的股东通过。股东会作出修改公司章程、增加或者减少注册资本的决议，以及公司合并、分立、解散或者变更公司形式的决议，应当经代表三分之二以上表决权的股东通过。",
+      "suggestion": "将普通决议门槛改为“经代表过半数表决权的股东通过”，不要使用“二分之一以上”。",
+      "evidence": [
+        {
+          "article_number": "八",
+          "text": "股东会作出决议，应当经代表二分之一以上表决权的股东通过。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "GOV-005-BOARD",
+      "rule_id": "GOV-005",
+      "category": "board",
+      "category_name": "董事会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "high",
+      "type": "compliance",
+      "title": "董事任期为五年，超过三年上限",
+      "description": "董事任期由公司章程规定，但每届任期不得超过三年。",
+      "legal_basis": [
+        "《公司法》第70条"
+      ],
+      "legal_excerpt": "董事任期由公司章程规定，但每届任期不得超过三年。董事任期届满，连选可以连任。",
+      "suggestion": "将董事每届任期调整为不超过三年，并可约定连选连任。",
+      "evidence": [
+        {
+          "article_number": "十一",
+          "text": "公司设董事会，董事会由两名董事组成，董事每届任期五年，任期届满可以连任。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "GOV-006-BOARD",
+      "rule_id": "GOV-006",
+      "category": "board",
+      "category_name": "董事会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "high",
+      "type": "compliance",
+      "title": "董事会人数少于三人",
+      "description": "有限责任公司董事会成员应为三人以上；规模较小或股东人数较少的公司可以依法不设董事会、设一名董事。",
+      "legal_basis": [
+        "《公司法》第68条",
+        "《公司法》第75条"
+      ],
+      "legal_excerpt": "有限责任公司董事会成员为三人以上，其成员中可以有公司职工代表。职工人数三百人以上的有限责任公司，除依法设监事会并有公司职工代表的外，其董事会成员中应当有公司职工代表。",
+      "suggestion": "将董事会调整为三人以上，或明确采用“不设董事会、设一名董事”的法定替代安排。",
+      "evidence": [
+        {
+          "article_number": "十一",
+          "text": "公司设董事会，董事会由两名董事组成，董事每届任期五年，任期届满可以连任。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "OPS-001-INVESTMENT_GUARANTEE",
+      "rule_id": "OPS-001",
+      "category": "investment_guarantee",
+      "category_name": "对外投资与担保",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "severity": "high",
+      "type": "compliance",
+      "title": "为股东或实际控制人担保的决议机构错误",
+      "description": "公司为公司股东或者实际控制人提供担保的，应当经股东会决议，不能仅由董事会决议。",
+      "legal_basis": [
+        "《公司法》第15条"
+      ],
+      "legal_excerpt": "公司向其他企业投资或者为他人提供担保，按照公司章程的规定，由董事会或者股东会决议；公司章程对投资或者担保的总额及单项投资或者担保的数额有限额规定的，不得超过规定的限额。公司为公司股东或者实际控制人提供担保的，应当经股东会决议。",
+      "suggestion": "将股东及实际控制人担保设为股东会特别决议事项，并完善关联股东回避。",
+      "evidence": [
+        {
+          "article_number": "十七",
+          "text": "公司为股东或者实际控制人提供担保的，由董事会决议。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "OPS-004-RELATED_PARTY",
+      "rule_id": "OPS-004",
+      "category": "related_party",
+      "category_name": "关联交易与竞业限制",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "severity": "high",
+      "type": "compliance",
+      "title": "竞业限制条款缺少法定审批程序",
+      "description": "董事、高级管理人员未向董事会或股东会报告并经决议通过，不得自营或为他人经营同类业务。",
+      "legal_basis": [
+        "《公司法》第182条",
+        "《公司法》第185条"
+      ],
+      "legal_excerpt": "董事、监事、高级管理人员，直接或者间接与本公司订立合同或者进行交易，应当就与订立合同或者进行交易有关的事项向董事会或者股东会报告，并按照公司章程的规定经董事会或者股东会决议通过。",
+      "suggestion": "改为“经董事会或股东会报告并决议通过后，方可自营或为他人经营同类业务”，并明确回避规则。",
+      "evidence": [
+        {
+          "article_number": "十八",
+          "text": "董事可以自营或者为他人经营与本公司同类的业务。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "REP-004-LEGAL_REPRESENTATIVE",
+      "rule_id": "REP-004",
+      "category": "legal_representative",
+      "category_name": "法定代表人",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "high",
+      "type": "compliance",
+      "title": "法定代表人的任职角色不符合新法",
+      "description": "法定代表人应由代表公司执行公司事务的董事或者经理担任，不能由监事、财务负责人等不承担执行公司事务职责的角色担任。",
+      "legal_basis": [
+        "《公司法》第10条"
+      ],
+      "legal_excerpt": "公司的法定代表人按照公司章程的规定，由代表公司执行公司事务的董事或者经理担任。担任法定代表人的董事或者经理辞任的，视为同时辞去法定代表人。",
+      "suggestion": "改为“由代表公司执行公司事务的董事/经理担任”，并明确产生和变更程序。",
+      "evidence": [
+        {
+          "article_number": "五",
+          "text": "公司的法定代表人由财务负责人担任，由股东会选举产生。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "FIN-001-PROFIT_DISTRIBUTION",
+      "rule_id": "FIN-001",
+      "category": "profit_distribution",
+      "category_name": "利润分配与公积金",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "severity": "medium",
+      "type": "compliance",
+      "title": "利润分配比例使用“认缴出资比例”",
+      "description": "新《公司法》以实缴出资比例为有限责任公司利润分配的默认规则；全体股东另有约定的除外。按认缴比例分配应确保全体股东形成有效一致约定。",
+      "legal_basis": [
+        "《公司法》第210条"
+      ],
+      "legal_excerpt": "公司分配当年税后利润时，应当提取利润的百分之十列入公司法定公积金。公司法定公积金累计额为公司注册资本的百分之五十以上的，可以不再提取。公司弥补亏损和提取公积金后所余税后利润，有限责任公司按照股东实缴的出资比例分配利润，全体股东约定不按照出资比例分配利润的除外；股份有限公司按照股东所持有的股份比例分配利润，公司章程另有规定的除外。",
+      "suggestion": "改为“按照股东实缴的出资比例分配利润”，或明确全体股东一致约定按认缴比例分配。",
+      "evidence": [
+        {
+          "article_number": "十六",
+          "text": "公司利润按照股东认缴的出资比例分配，不提取法定公积金。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "GOV-008-SUPERVISION",
+      "rule_id": "GOV-008",
+      "category": "supervision",
+      "category_name": "监督机构",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "medium",
+      "type": "partial",
+      "title": "仅约定不设监事会，替代监督安排不完整",
+      "description": "不设监事会并不当然等于不设监事。规模较小或股东人数较少的公司可设一名监事，或经全体股东一致同意不设监事，也可在董事会设审计委员会。",
+      "legal_basis": [
+        "《公司法》第69条",
+        "《公司法》第76条",
+        "《公司法》第83条"
+      ],
+      "legal_excerpt": "有限责任公司可以按照公司章程的规定在董事会中设置由董事组成的审计委员会，行使本法规定的监事会的职权，不设监事会或者监事。",
+      "suggestion": "明确选择一名监事、审计委员会或经全体股东一致同意不设监事，并完善对应职权。",
+      "evidence": [
+        {
+          "article_number": "十四",
+          "text": "公司不设监事会。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "REP-003-LEGAL_REPRESENTATIVE",
+      "rule_id": "REP-003",
+      "category": "legal_representative",
+      "category_name": "法定代表人",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "medium",
+      "type": "partial",
+      "title": "未明确法定代表人变更办法",
+      "description": "已识别到法定代表人条款，但未看到辞任后的变更、补任或接任程序。",
+      "legal_basis": [
+        "《公司法》第10条",
+        "《公司法》第46条"
+      ],
+      "legal_excerpt": "公司的法定代表人按照公司章程的规定，由代表公司执行公司事务的董事或者经理担任。担任法定代表人的董事或者经理辞任的，视为同时辞去法定代表人。",
+      "suggestion": "补充法定代表人辞任、变更决议、登记变更及交接程序。",
+      "evidence": [
+        {
+          "article_number": "五",
+          "text": "公司的法定代表人由财务负责人担任，由股东会选举产生。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "EQ-001-EQUITY_TRANSFER",
+      "rule_id": "EQ-001",
+      "category": "equity_transfer",
+      "category_name": "股权转让与继承",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "severity": "low",
+      "type": "quality",
+      "title": "沿用“视为同意转让”的旧法表述",
+      "description": "新法下其他股东逾期未答复，视为放弃优先购买权，而非直接视为同意转让。章程可另行规定，但建议与新法衔接。",
+      "legal_basis": [
+        "《公司法》第84条"
+      ],
+      "legal_excerpt": "股东向股东以外的人转让股权的，应当将股权转让的数量、价格、支付方式和期限等事项书面通知其他股东，其他股东在同等条件下有优先购买权。股东自接到书面通知之日起三十日内未答复的，视为放弃优先购买权。公司章程对股权转让另有规定的，从其规定。",
+      "suggestion": "改为“自接到书面通知之日起三十日内未答复的，视为放弃优先购买权”。",
+      "evidence": [
+        {
+          "article_number": "十五",
+          "text": "股东转让股权须经其他股东过半数同意，其他股东自接到通知之日起三十日内未答复的，视为同意转让。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "GOV-003-SHAREHOLDERS_MEETING",
+      "rule_id": "GOV-003",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "low",
+      "type": "quality",
+      "title": "建议明示特别决议的三分之二门槛",
+      "description": "未在股东会条款中看到三分之二以上表决权的特别决议规则；即使法律已有兜底，明示有助于减少会议争议。",
+      "legal_basis": [
+        "《公司法》第66条"
+      ],
+      "legal_excerpt": "股东会的议事方式和表决程序，除本法有规定的外，由公司章程规定。股东会作出决议，应当经代表过半数表决权的股东通过。股东会作出修改公司章程、增加或者减少注册资本的决议，以及公司合并、分立、解散或者变更公司形式的决议，应当经代表三分之二以上表决权的股东通过。",
+      "suggestion": "列明修改章程、增减资、合并、分立、解散、变更公司形式的特别决议门槛。",
+      "evidence": [
+        {
+          "article_number": "七",
+          "text": "股东会是公司的权力机构，行使决定公司的经营方针和投资计划、修改公司章程、增加或者减少注册资本以及合并、分立、解散等职权。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "八",
+          "text": "股东会作出决议，应当经代表二分之一以上表决权的股东通过。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "九",
+          "text": "股东会作出修改公司章程、增加或者减少注册资本、合并、分立、解散的决议，应当经代表过半数表决权的股东通过。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.82
+    },
+    {
+      "id": "GOV-004-SHAREHOLDERS_MEETING",
+      "rule_id": "GOV-004",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "low",
+      "type": "quality",
+      "title": "沿用旧法“决定经营方针和投资计划”表述",
+      "description": "新《公司法》第五十九条未再列举股东会“决定公司的经营方针和投资计划”，董事会职权中规定“决定公司的经营计划和投资方案”。章程可授予其他职权，但建议避免旧模板无意识沿用。",
+      "legal_basis": [
+        "《公司法》第59条",
+        "《公司法》第67条"
+      ],
+      "legal_excerpt": "股东会行使下列职权：（一）选举和更换董事、监事，决定有关董事、监事的报酬事项；（二）审议批准董事会的报告；（三）审议批准监事会的报告；（四）审议批准公司的利润分配方案和弥补亏损方案；（五）对公司增加或者减少注册资本作出决议；（六）对发行公司债券作出决议；（七）对公司合并、分立、解散、清算或者变更公司形式作出决议；（八）修改公司章程；（九）公司章程规定的其他职权。",
+      "suggestion": "结合治理架构，将经营计划与投资方案的决策权限明确配置给董事会，或在章程中说明保留该职权的商业理由。",
+      "evidence": [
+        {
+          "article_number": "七",
+          "text": "股东会是公司的权力机构，行使决定公司的经营方针和投资计划、修改公司章程、增加或者减少注册资本以及合并、分立、解散等职权。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "八",
+          "text": "股东会作出决议，应当经代表二分之一以上表决权的股东通过。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "九",
+          "text": "股东会作出修改公司章程、增加或者减少注册资本、合并、分立、解散的决议，应当经代表过半数表决权的股东通过。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.86
+    },
+    {
+      "id": "GOV-007-BOARD",
+      "rule_id": "GOV-007",
+      "category": "board",
+      "category_name": "董事会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "severity": "low",
+      "type": "quality",
+      "title": "沿用“执行董事”旧称",
+      "description": "新《公司法》第七十五条使用“不设董事会，设一名董事”的表述，不再使用“执行董事”概念。",
+      "legal_basis": [
+        "《公司法》第75条"
+      ],
+      "legal_excerpt": "规模较小或者股东人数较少的有限责任公司，可以不设董事会，设一名董事，行使本法规定的董事会的职权。该董事可以兼任公司经理。",
+      "suggestion": "如章程选择简化治理结构，建议改为“不设董事会，设一名董事”，并同步明确其职权。",
+      "evidence": [
+        {
+          "article_number": "十一",
+          "text": "公司设董事会，董事会由两名董事组成，董事每届任期五年，任期届满可以连任。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "十二",
+          "text": "公司不设董事会时，设执行董事一名，执行董事行使董事会职权。",
+          "confidence": 0.86
+        },
+        {
+          "article_number": "十三",
+          "text": "董事会负责公司的日常经营管理工作。",
+          "confidence": 0.86
+        }
+      ],
+      "confidence": 0.88
+    }
+  ],
+  "articles": [
+    {
+      "index": 1,
+      "number": "一",
+      "text": "公司名称为上海远航贸易有限公司，住所为上海市闵行区莘建东路58号。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "basic_info",
+      "category_name": "公司名称与住所",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "basic_info",
+          0.86
+        ],
+        [
+          "amendment_misc",
+          0.0567
+        ],
+        [
+          "shareholder_rights",
+          0.0456
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 2,
+      "number": "二",
+      "text": "公司经营范围为：日用百货、办公用品、电子产品的批发与零售，商务信息咨询。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "business_scope",
+      "category_name": "经营范围",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "business_scope",
+          0.86
+        ],
+        [
+          "basic_info",
+          0.0328
+        ],
+        [
+          "shareholder_rights",
+          0.0307
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 3,
+      "number": "三",
+      "text": "公司注册资本为人民币100万元，股东甲认缴80万元，股东乙认缴20万元。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "capital_contribution",
+      "category_name": "注册资本与股东出资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_contribution",
+          0.86
+        ],
+        [
+          "capital_change",
+          0.0661
+        ],
+        [
+          "amendment_misc",
+          0.0296
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 4,
+      "number": "四",
+      "text": "股东甲以货币出资80万元，股东乙以货币出资20万元，剩余出资自公司成立之日起二十年内缴足。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "capital_contribution",
+      "category_name": "注册资本与股东出资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_contribution",
+          0.86
+        ],
+        [
+          "amendment_misc",
+          0.0327
+        ],
+        [
+          "profit_distribution",
+          0.0307
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 5,
+      "number": "五",
+      "text": "公司的法定代表人由财务负责人担任，由股东会选举产生。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "legal_representative",
+      "category_name": "法定代表人",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "legal_representative",
+          0.86
+        ],
+        [
+          "board",
+          0.0683
+        ],
+        [
+          "shareholders_meeting",
+          0.0589
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 6,
+      "number": "六",
+      "text": "本章程自公司登记机关核准之日起生效。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "amendment_misc",
+      "category_name": "章程修改与附则",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "amendment_misc",
+          0.86
+        ],
+        [
+          "basic_info",
+          0.1377
+        ],
+        [
+          "dissolution_liquidation",
+          0.0485
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 7,
+      "number": "七",
+      "text": "股东会是公司的权力机构，行使决定公司的经营方针和投资计划、修改公司章程、增加或者减少注册资本以及合并、分立、解散等职权。",
+      "chapter": "二",
+      "chapter_title": "股东会",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "shareholders_meeting",
+          0.86
+        ],
+        [
+          "capital_change",
+          0.1759
+        ],
+        [
+          "board",
+          0.1288
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 8,
+      "number": "八",
+      "text": "股东会作出决议，应当经代表二分之一以上表决权的股东通过。",
+      "chapter": "二",
+      "chapter_title": "股东会",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "shareholders_meeting",
+          0.86
+        ],
+        [
+          "amendment_misc",
+          0.0709
+        ],
+        [
+          "profit_distribution",
+          0.0653
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 9,
+      "number": "九",
+      "text": "股东会作出修改公司章程、增加或者减少注册资本、合并、分立、解散的决议，应当经代表过半数表决权的股东通过。",
+      "chapter": "二",
+      "chapter_title": "股东会",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "shareholders_meeting",
+          0.86
+        ],
+        [
+          "capital_change",
+          0.2558
+        ],
+        [
+          "amendment_misc",
+          0.1243
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 10,
+      "number": "十",
+      "text": "股东会会议每年召开一次，由董事长负责通知和主持。",
+      "chapter": "二",
+      "chapter_title": "股东会",
+      "category": "shareholders_meeting",
+      "category_name": "股东会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "shareholders_meeting",
+          0.86
+        ],
+        [
+          "supervision",
+          0.2138
+        ],
+        [
+          "board",
+          0.1859
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 11,
+      "number": "十一",
+      "text": "公司设董事会，董事会由两名董事组成，董事每届任期五年，任期届满可以连任。",
+      "chapter": "三",
+      "chapter_title": "董事会",
+      "category": "board",
+      "category_name": "董事会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "board",
+          0.86
+        ],
+        [
+          "supervision",
+          0.3996
+        ],
+        [
+          "dissolution_liquidation",
+          0.0675
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 12,
+      "number": "十二",
+      "text": "公司不设董事会时，设执行董事一名，执行董事行使董事会职权。",
+      "chapter": "三",
+      "chapter_title": "董事会",
+      "category": "board",
+      "category_name": "董事会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "board",
+          0.86
+        ],
+        [
+          "supervision",
+          0.2963
+        ],
+        [
+          "shareholders_meeting",
+          0.0509
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 13,
+      "number": "十三",
+      "text": "董事会负责公司的日常经营管理工作。",
+      "chapter": "三",
+      "chapter_title": "董事会",
+      "category": "board",
+      "category_name": "董事会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "board",
+          0.86
+        ],
+        [
+          "business_scope",
+          0.0955
+        ],
+        [
+          "supervision",
+          0.0804
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 14,
+      "number": "十四",
+      "text": "公司不设监事会。",
+      "chapter": "四",
+      "chapter_title": "监督机构",
+      "category": "supervision",
+      "category_name": "监督机构",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "supervision",
+          0.86
+        ],
+        [
+          "board",
+          0.1178
+        ],
+        [
+          "shareholders_meeting",
+          0.0447
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 15,
+      "number": "十五",
+      "text": "股东转让股权须经其他股东过半数同意，其他股东自接到通知之日起三十日内未答复的，视为同意转让。",
+      "chapter": "五",
+      "chapter_title": "股权转让",
+      "category": "equity_transfer",
+      "category_name": "股权转让与继承",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "equity_transfer",
+          0.86
+        ],
+        [
+          "amendment_misc",
+          0.0838
+        ],
+        [
+          "capital_contribution",
+          0.0548
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 16,
+      "number": "十六",
+      "text": "公司利润按照股东认缴的出资比例分配，不提取法定公积金。",
+      "chapter": "六",
+      "chapter_title": "利润分配",
+      "category": "profit_distribution",
+      "category_name": "利润分配与公积金",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "profit_distribution",
+          0.86
+        ],
+        [
+          "shareholder_rights",
+          0.0561
+        ],
+        [
+          "capital_contribution",
+          0.0367
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 17,
+      "number": "十七",
+      "text": "公司为股东或者实际控制人提供担保的，由董事会决议。",
+      "chapter": "七",
+      "chapter_title": "对外担保与竞业",
+      "category": "investment_guarantee",
+      "category_name": "对外投资与担保",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "investment_guarantee",
+          0.86
+        ],
+        [
+          "board",
+          0.0727
+        ],
+        [
+          "related_party",
+          0.0588
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 18,
+      "number": "十八",
+      "text": "董事可以自营或者为他人经营与本公司同类的业务。",
+      "chapter": "七",
+      "chapter_title": "对外担保与竞业",
+      "category": "related_party",
+      "category_name": "关联交易与竞业限制",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "related_party",
+          0.86
+        ],
+        [
+          "business_scope",
+          0.1378
+        ],
+        [
+          "board",
+          0.0876
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 19,
+      "number": "十九",
+      "text": "公司减少注册资本无需通知债权人，也无需进行公告。",
+      "chapter": "八",
+      "chapter_title": "注册资本变更",
+      "category": "capital_change",
+      "category_name": "增资与减资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_change",
+          0.86
+        ],
+        [
+          "equity_transfer",
+          0.0621
+        ],
+        [
+          "dissolution_liquidation",
+          0.0536
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 20,
+      "number": "二十",
+      "text": "股东为公司清算义务人，公司解散后由股东组成清算组进行清算。",
+      "chapter": "九",
+      "chapter_title": "解散与清算",
+      "category": "dissolution_liquidation",
+      "category_name": "解散与清算",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "dissolution_liquidation",
+          0.86
+        ],
+        [
+          "shareholder_rights",
+          0.0212
+        ],
+        [
+          "board",
+          0.0207
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 21,
+      "number": "二十一",
+      "text": "清算组负责清理公司财产，处理公司未了结业务。",
+      "chapter": "九",
+      "chapter_title": "解散与清算",
+      "category": "dissolution_liquidation",
+      "category_name": "解散与清算",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "dissolution_liquidation",
+          0.86
+        ],
+        [
+          "business_scope",
+          0.0572
+        ],
+        [
+          "shareholder_rights",
+          0.0552
+        ]
+      ],
+      "classification_source": "rule_prior"
+    }
+  ],
+  "image_url": "/results/6b0b4ce060b5/report.png",
+  "json_url": "/results/6b0b4ce060b5/result.json",
+  "legal_notice": "本报告由“章程智审”基于有限规则库与本地文本分类模型生成，仅用于辅助审查和风险提示，不构成正式法律意见书。具体结论应结合公司类型、成立时间、行业准入、登记机关要求及最新法规，由执业律师人工复核。"
+}

@@ -1,0 +1,733 @@
+{
+  "result_id": "885690a2958d",
+  "filename": "03_一人公司示例_星河设计工作室有限公司章程.docx",
+  "title": "星河设计工作室有限公司章程",
+  "company_name": "星河设计工作室有限公司",
+  "company_type": "有限责任公司",
+  "is_one_person": true,
+  "created_at": "2026-12-30 17:41:17",
+  "score": 100,
+  "grade": "A",
+  "grade_label": "结构清晰",
+  "summary": "系统识别到 3 个章节、17 条条款，15 类核心审查维度均已覆盖，未触发已配置的缺失与合规规则，综合得分 100 分。建议在正式使用前由执业律师结合最新监管要求复核。",
+  "narrative_source": "模板综述",
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "stats": {
+    "article_count": 17,
+    "chapter_count": 3,
+    "character_count": 976,
+    "covered_count": 13,
+    "missing_count": 0,
+    "model_available": 1,
+    "low_confidence_articles": 0
+  },
+  "dimensions": [
+    {
+      "key": "foundation",
+      "name": "基础登记",
+      "description": "名称、住所与经营范围是否齐备",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    {
+      "key": "capital",
+      "name": "资本与股东",
+      "description": "出资安排是否明确，股东权利是否可落地",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    {
+      "key": "governance",
+      "name": "治理结构",
+      "description": "权力机构、监督机构与法定代表人是否匹配",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    {
+      "key": "operation",
+      "name": "运营与变更",
+      "description": "分配、担保、关联交易与增减资是否可预期",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    {
+      "key": "termination",
+      "name": "终止与附则",
+      "description": "退出、清算、修改与生效规则是否完整",
+      "score": 100,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  ],
+  "coverage": [
+    {
+      "key": "basic_info",
+      "name": "公司名称与住所",
+      "dimension": "foundation",
+      "dimension_name": "基础登记",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第1项、第95条第1项、第7—8条",
+      "description": "公司名称应标明组织形态，住所应与主要办事机构所在地一致。",
+      "article_numbers": [
+        "一"
+      ]
+    },
+    {
+      "key": "business_scope",
+      "name": "经营范围",
+      "dimension": "foundation",
+      "dimension_name": "基础登记",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第2项、第95条第2项、第9条",
+      "description": "经营范围应明确；须经批准的项目应在取得批准后开展。",
+      "article_numbers": [
+        "二"
+      ]
+    },
+    {
+      "key": "capital_contribution",
+      "name": "注册资本与股东出资",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第3—5项、第47—54条、第95条第4、6项",
+      "description": "注册资本、股东、出资额、出资方式与出资日期应具体明确。",
+      "article_numbers": [
+        "三",
+        "四"
+      ]
+    },
+    {
+      "key": "shareholder_rights",
+      "name": "股东权利与义务",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第57条、第210条",
+      "description": "建议明示知情权、表决权、分红权与出资义务，减少解释争议。",
+      "article_numbers": [
+        "五"
+      ]
+    },
+    {
+      "key": "equity_transfer",
+      "name": "股权转让与继承",
+      "dimension": "capital",
+      "dimension_name": "资本与股东",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第84—90条",
+      "description": "建议约定对外转让通知、优先购买权及股东资格继承规则。",
+      "article_numbers": [
+        "九"
+      ]
+    },
+    {
+      "key": "shareholders_meeting",
+      "name": "股东会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载（一人公司可调整）",
+      "status": "法定调整",
+      "article_count": 0,
+      "confidence": 0.0,
+      "legal_ref": "《公司法》第46条第6项、第58—66条",
+      "description": "应明确股东会组成、职权与议事规则；一人公司可采用股东书面决定。",
+      "article_numbers": []
+    },
+    {
+      "key": "board",
+      "name": "董事会",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载（小型公司可替代）",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第46条第6项、第67—75条",
+      "description": "应明确董事会组成、职权与议事规则；小型公司可设一名董事。",
+      "article_numbers": [
+        "七"
+      ]
+    },
+    {
+      "key": "supervision",
+      "name": "监督机构",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "条件适用",
+      "status": "替代安排",
+      "article_count": 0,
+      "confidence": 0.0,
+      "legal_ref": "《公司法》第46条第6项、第69条、第76—83条",
+      "description": "可根据公司规模选择监事会、一名监事、审计委员会等法定监督安排。",
+      "article_numbers": []
+    },
+    {
+      "key": "legal_representative",
+      "name": "法定代表人",
+      "dimension": "governance",
+      "dimension_name": "治理结构",
+      "requirement": "必载",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第10—11条、第46条第7项、第95条第8项",
+      "description": "应明确法定代表人产生、变更办法，并由执行公司事务的董事或经理担任。",
+      "article_numbers": [
+        "六"
+      ]
+    },
+    {
+      "key": "profit_distribution",
+      "name": "利润分配与公积金",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导（股份公司必载）",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第210—214条、第95条第10项",
+      "description": "宜明确实缴出资比例、法定公积金与分配时点，避免与法定规则冲突。",
+      "article_numbers": [
+        "十"
+      ]
+    },
+    {
+      "key": "investment_guarantee",
+      "name": "对外投资与担保",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第15条",
+      "description": "建议明确投资、担保的决议机构与限额，并为股东及实际控制人担保设置特别规则。",
+      "article_numbers": [
+        "十一"
+      ]
+    },
+    {
+      "key": "related_party",
+      "name": "关联交易与竞业限制",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第182—186条",
+      "description": "建议约定关联交易报告、审批与回避规则，以及竞业限制的审批程序。",
+      "article_numbers": [
+        "八",
+        "十二"
+      ]
+    },
+    {
+      "key": "capital_change",
+      "name": "增资与减资",
+      "dimension": "operation",
+      "dimension_name": "运营与变更",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 1,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第218—228条",
+      "description": "宜明确增减资程序、优先认缴与债权人保护安排。",
+      "article_numbers": [
+        "十三"
+      ]
+    },
+    {
+      "key": "dissolution_liquidation",
+      "name": "解散与清算",
+      "dimension": "termination",
+      "dimension_name": "终止与附则",
+      "requirement": "倡导（股份公司必载）",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第229—242条、第95条第11项",
+      "description": "宜明确解散事由、清算组组成、债权人通知与剩余财产分配。",
+      "article_numbers": [
+        "十四",
+        "十五"
+      ]
+    },
+    {
+      "key": "amendment_misc",
+      "name": "章程修改与附则",
+      "dimension": "termination",
+      "dimension_name": "终止与附则",
+      "requirement": "倡导",
+      "status": "已覆盖",
+      "article_count": 2,
+      "confidence": 0.86,
+      "legal_ref": "《公司法》第5条、第66条、第87条",
+      "description": "宜明确修改程序、解释、生效、附件与未尽事宜处理。",
+      "article_numbers": [
+        "十六",
+        "十七"
+      ]
+    }
+  ],
+  "findings": [],
+  "articles": [
+    {
+      "index": 1,
+      "number": "一",
+      "text": "公司名称为星河设计工作室有限公司，公司类型为有限责任公司，住所为上海市徐汇区漕溪北路88号。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "basic_info",
+      "category_name": "公司名称与住所",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "basic_info",
+          0.86
+        ],
+        [
+          "board",
+          0.0504
+        ],
+        [
+          "amendment_misc",
+          0.0442
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 2,
+      "number": "二",
+      "text": "公司的经营范围为：专业设计服务、平面设计、工业设计服务、品牌管理。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "business_scope",
+      "category_name": "经营范围",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "business_scope",
+          0.86
+        ],
+        [
+          "related_party",
+          0.0476
+        ],
+        [
+          "board",
+          0.0448
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 3,
+      "number": "三",
+      "text": "公司为自然人独资的有限责任公司，股东甲为唯一股东。公司注册资本为人民币10万元，股东甲认缴10万元，持股比例100%。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "capital_contribution",
+      "category_name": "注册资本与股东出资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_contribution",
+          0.86
+        ],
+        [
+          "capital_change",
+          0.0713
+        ],
+        [
+          "equity_transfer",
+          0.0463
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 4,
+      "number": "四",
+      "text": "股东甲以货币出资10万元，自公司成立之日起五年内缴足。股东应按期足额缴纳出资，不得抽逃出资。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "capital_contribution",
+      "category_name": "注册资本与股东出资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_contribution",
+          0.86
+        ],
+        [
+          "profit_distribution",
+          0.0201
+        ],
+        [
+          "shareholder_rights",
+          0.0191
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 5,
+      "number": "五",
+      "text": "股东享有查阅、复制公司章程和财务会计报告的权利。公司不设股东会，股东作出修改章程、增减资、合并、分立、解散等重大事项的决定时，应采用书面形式，由股东签名后置备于公司。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "shareholder_rights",
+      "category_name": "股东权利与义务",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "shareholder_rights",
+          0.86
+        ],
+        [
+          "amendment_misc",
+          0.1668
+        ],
+        [
+          "shareholders_meeting",
+          0.1316
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 6,
+      "number": "六",
+      "text": "公司的法定代表人由代表公司执行公司事务的董事担任。法定代表人辞任的，由股东依法确定新的法定代表人并办理变更登记。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "legal_representative",
+      "category_name": "法定代表人",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "legal_representative",
+          0.86
+        ],
+        [
+          "board",
+          0.0204
+        ],
+        [
+          "supervision",
+          0.0176
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 7,
+      "number": "七",
+      "text": "公司不设董事会，设一名董事，行使公司法规定的董事会职权。董事每届任期三年，可以连任。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "board",
+      "category_name": "董事会",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "board",
+          0.86
+        ],
+        [
+          "supervision",
+          0.4287
+        ],
+        [
+          "shareholders_meeting",
+          0.0595
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 8,
+      "number": "八",
+      "text": "经全体股东一致同意，公司不设监事。董事应履行忠实义务和勤勉义务，接受股东监督。",
+      "chapter": "一",
+      "chapter_title": "总则",
+      "category": "related_party",
+      "category_name": "关联交易与竞业限制",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "related_party",
+          0.86
+        ],
+        [
+          "supervision",
+          0.3422
+        ],
+        [
+          "board",
+          0.0924
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 9,
+      "number": "九",
+      "text": "股东向股东以外的人转让股权，应书面通知其他股东并保障其优先购买权。自然人股东死亡后，合法继承人可以依法继承股东资格。",
+      "chapter": "二",
+      "chapter_title": "股权与利润",
+      "category": "equity_transfer",
+      "category_name": "股权转让与继承",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "equity_transfer",
+          0.86
+        ],
+        [
+          "shareholder_rights",
+          0.0408
+        ],
+        [
+          "capital_change",
+          0.0408
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 10,
+      "number": "十",
+      "text": "公司弥补亏损和提取法定公积金后的剩余税后利润，按照股东实缴的出资比例分配。分配当年税后利润时，应提取百分之十列入法定公积金。",
+      "chapter": "二",
+      "chapter_title": "股权与利润",
+      "category": "profit_distribution",
+      "category_name": "利润分配与公积金",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "profit_distribution",
+          0.86
+        ],
+        [
+          "shareholder_rights",
+          0.0616
+        ],
+        [
+          "capital_contribution",
+          0.0292
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 11,
+      "number": "十一",
+      "text": "公司对外投资或者为他人提供担保，由董事决议；为股东或者实际控制人提供担保的，应经股东书面决定。",
+      "chapter": "二",
+      "chapter_title": "股权与利润",
+      "category": "investment_guarantee",
+      "category_name": "对外投资与担保",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "investment_guarantee",
+          0.86
+        ],
+        [
+          "related_party",
+          0.0273
+        ],
+        [
+          "board",
+          0.0263
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 12,
+      "number": "十二",
+      "text": "董事、高级管理人员与本公司进行关联交易，应向股东报告并取得书面决定，关联董事应依法回避。",
+      "chapter": "二",
+      "chapter_title": "股权与利润",
+      "category": "related_party",
+      "category_name": "关联交易与竞业限制",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "related_party",
+          0.86
+        ],
+        [
+          "supervision",
+          0.038
+        ],
+        [
+          "dissolution_liquidation",
+          0.0351
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 13,
+      "number": "十三",
+      "text": "公司增加或者减少注册资本，应依法由股东作出书面决定并办理变更登记。减资应依法通知和公告债权人。",
+      "chapter": "三",
+      "chapter_title": "变更与终止",
+      "category": "capital_change",
+      "category_name": "增资与减资",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "capital_change",
+          0.86
+        ],
+        [
+          "equity_transfer",
+          0.0402
+        ],
+        [
+          "capital_contribution",
+          0.0324
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 14,
+      "number": "十四",
+      "text": "公司因营业期限届满或者股东决定解散时，应依法进行清算。董事为清算义务人，应在解散事由出现之日起十五日内组成清算组。",
+      "chapter": "三",
+      "chapter_title": "变更与终止",
+      "category": "dissolution_liquidation",
+      "category_name": "解散与清算",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "dissolution_liquidation",
+          0.86
+        ],
+        [
+          "supervision",
+          0.0361
+        ],
+        [
+          "amendment_misc",
+          0.0353
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 15,
+      "number": "十五",
+      "text": "清算组应依法通知和公告债权人，清理公司财产、清偿债务。公司剩余财产按照股东出资比例分配。",
+      "chapter": "三",
+      "chapter_title": "变更与终止",
+      "category": "dissolution_liquidation",
+      "category_name": "解散与清算",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "dissolution_liquidation",
+          0.86
+        ],
+        [
+          "shareholder_rights",
+          0.1808
+        ],
+        [
+          "capital_change",
+          0.1256
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 16,
+      "number": "十六",
+      "text": "本章程的修改由股东作出书面决定并依法办理变更登记。本章程未尽事宜，依照《中华人民共和国公司法》等法律法规执行。",
+      "chapter": "三",
+      "chapter_title": "变更与终止",
+      "category": "amendment_misc",
+      "category_name": "章程修改与附则",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "amendment_misc",
+          0.86
+        ],
+        [
+          "legal_representative",
+          0.0874
+        ],
+        [
+          "equity_transfer",
+          0.0747
+        ]
+      ],
+      "classification_source": "rule_prior"
+    },
+    {
+      "index": 17,
+      "number": "十七",
+      "text": "本章程自股东签名之日起生效，由公司置备并供股东查阅。",
+      "chapter": "三",
+      "chapter_title": "变更与终止",
+      "category": "amendment_misc",
+      "category_name": "章程修改与附则",
+      "confidence": 0.86,
+      "top3": [
+        [
+          "amendment_misc",
+          0.86
+        ],
+        [
+          "capital_contribution",
+          0.0619
+        ],
+        [
+          "equity_transfer",
+          0.0553
+        ]
+      ],
+      "classification_source": "rule_prior"
+    }
+  ],
+  "image_url": "/results/885690a2958d/report.png",
+  "json_url": "/results/885690a2958d/result.json",
+  "legal_notice": "本报告由“章程智审”基于有限规则库与本地文本分类模型生成，仅用于辅助审查和风险提示，不构成正式法律意见书。具体结论应结合公司类型、成立时间、行业准入、登记机关要求及最新法规，由执业律师人工复核。"
+}
