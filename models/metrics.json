@@ -1,0 +1,145 @@
+{
+  "accuracy": 0.9867,
+  "macro_f1": 0.9865,
+  "weighted_f1": 0.9865,
+  "per_class": {
+    "basic_info": {
+      "name": "公司名称与住所",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "business_scope": {
+      "name": "经营范围",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "capital_contribution": {
+      "name": "注册资本与股东出资",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "shareholder_rights": {
+      "name": "股东权利与义务",
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "support": 5
+    },
+    "equity_transfer": {
+      "name": "股权转让与继承",
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1": 0.9091,
+      "support": 5
+    },
+    "shareholders_meeting": {
+      "name": "股东会",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "board": {
+      "name": "董事会",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "supervision": {
+      "name": "监督机构",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "legal_representative": {
+      "name": "法定代表人",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "profit_distribution": {
+      "name": "利润分配与公积金",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "investment_guarantee": {
+      "name": "对外投资与担保",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "related_party": {
+      "name": "关联交易与竞业限制",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "capital_change": {
+      "name": "增资与减资",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "dissolution_liquidation": {
+      "name": "解散与清算",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "amendment_misc": {
+      "name": "章程修改与附则",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    }
+  },
+  "model": "feature_hashing_tfidf_softmax_regression+domain_rule_prior",
+  "pure_model_accuracy": 0.7067,
+  "hybrid_accuracy": 0.9867,
+  "rule_prior_override_count": 71,
+  "rule_prior_override_accuracy": 0.9859,
+  "train_size": 314,
+  "test_size": 75,
+  "feature_dimensions": 4096,
+  "ngram_range": [
+    2,
+    4
+  ],
+  "iterations_run": 168,
+  "initial_loss": 2.711951,
+  "final_training_loss": 1.434942,
+  "python": "3.12.8",
+  "numpy": "2.4.6",
+  "trained_at": "2026-12-30T17:37:17+08:00",
+  "top_confusions": [
+    {
+      "expected": "shareholder_rights",
+      "predicted": "equity_transfer",
+      "count": 1
+    }
+  ],
+  "test_errors": [
+    {
+      "text": "股东转让出资后，应配合公司办理股东名册和章程的相应变更。",
+      "expected": "shareholder_rights",
+      "predicted": "equity_transfer",
+      "confidence": 0.86
+    }
+  ]
+}
