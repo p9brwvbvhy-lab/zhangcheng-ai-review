@@ -170,7 +170,7 @@ python -m pytest -q
 
 ## 8. 远程仓库
 
-仓库地址：待上传后补充。
+仓库地址：<https://github.com/p9brwvbvhy-lab/zhangcheng-ai-review>
 
 如本地推送遇到权限问题，请参考文档中的 Git 推送说明，不要将 Token 写入仓库。
 
